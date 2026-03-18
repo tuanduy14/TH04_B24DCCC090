@@ -60,6 +60,53 @@
 	component: './QuanLyDeThi',
 	icon: 'FileTextOutlined',
 },
+{
+  path: '/quan-ly-van-bang',
+  name: 'QuanLyVanBang',
+  icon: 'FileProtectOutlined',
+  routes: [
+    {
+      path: '/quan-ly-van-bang',
+      redirect: '/quan-ly-van-bang/dashboard',
+    },
+    {
+      path: '/quan-ly-van-bang/dashboard',
+      name: 'Dashboard',
+      component: './QuanLyVanbang/Dashboard',
+    },
+    {
+      path: '/quan-ly-van-bang/quan-ly',
+      name: 'QuanLy',
+      routes: [
+        {
+          path: '/quan-ly-van-bang/quan-ly/so-van-bang',
+          name: 'SoVanBang',
+          component: './QuanLyVanbang/QuanLy/SoVanBang',
+        },
+        {
+          path: '/quan-ly-van-bang/quan-ly/quyet-dinh',
+          name: 'QuyetDinh',
+          component: './QuanLyVanbang/QuanLy/QuyetDinh',
+        },
+        {
+          path: '/quan-ly-van-bang/quan-ly/cau-hinh',
+          name: 'CauHinh',
+          component: './QuanLyVanbang/QuanLy/CauHinh',
+        },
+        {
+          path: '/quan-ly-van-bang/quan-ly/thong-tin-van-bang',
+          name: 'ThongTinVanBang',
+          component: './QuanLyVanbang/QuanLy/ThongTinVanBang',
+        },
+      ],
+    },
+    {
+      path: '/quan-ly-van-bang/tra-cuu',
+      name: 'TraCuu',
+      component: './QuanLyVanbang/TraCuu',
+    },
+  ],
+},
 
 	// DANH MUC HE THONG
 	// {
